@@ -14,6 +14,15 @@
 - The font covers Traditional Chinese, Simplified Chinese, Japanese kana,
   Korean and Latin, so that one font is enough for all of them.
 
+## Weights
+
+- Every glyph comes from a published source font: 粉圓 or 資源圓體. No glyph or
+  weight is made by machine, such as by thickening or thinning outlines;
+  scaling and moving a source glyph to line it up is all the build does to it.
+- 珍奶圓體 comes only in the weights 粉圓 itself comes in. 粉圓 has only
+  Regular, so 珍奶圓體 is Regular only. A weight is added when 粉圓 publishes
+  it, with the 資源圓體 weight closest to it as the fill.
+
 ## The Name
 
 - The font is called 珍奶圓體 in Traditional Chinese, 珍奶圆体 in Simplified
