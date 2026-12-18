@@ -29,7 +29,7 @@
 
 - The font and the scripts that build it are under the SIL Open Font License
   1.1, the license of both source fonts and its latest version. `OFL.txt` lists
-  every copyright holder of the source fonts, and `LICENSE-Apache-2.0.txt`
+  every copyright holder of the source fonts, and `Kosugi-Maru-Apache-2.0.txt`
   comes with it for the Kosugi Maru parts of 粉圓.
 
 [Back to the README](../README.md)
