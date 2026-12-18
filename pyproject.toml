@@ -1,0 +1,26 @@
+[project]
+name = "boba-tea"
+version = "1.001"
+description = "珍奶圓體 (Boba Tea): jf open 粉圓 with the characters it lacks filled in from 資源圓體."
+license = "OFL-1.1"
+requires-python = ">=3.13, <3.14"
+dependencies = ["fonttools==4.69.1", "py7zr==1.1.4", "pillow==13.0.0"]
+
+[dependency-groups]
+dev = ["pytest==9.2.0"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tools"]
+
+[tool.rumdl]
+exclude = [".agents", ".cache", "build", ".venv"]
+
+[tool.rumdl.MD013]
+code-blocks = false
+
+[tool.ruff]
+line-length = 120

@@ -1,0 +1,5 @@
+/.agents/worktrees/
+/.cache/
+/build/
+.venv/
+__pycache__/
