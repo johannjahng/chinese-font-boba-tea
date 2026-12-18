@@ -1,15 +1,9 @@
 Copyright (c) 2026, Johann 約翰 (https://github.com/johannjahng/chinese-font-boba-tea).
-Copyright (c) 2020-2024, justfont Co., LTD. (https://justfont.com/huninn/),
-with Reserved Font Names 'open huninn' and 'huninn'.
-Copyright (c) 2011-2016, The Varela Round Project Authors (https://github.com/alefalefalef/Varela-Round-Hebrew/),
-with Reserved Font Names 'Varela' and 'Varela Round'.
+Copyright (c) 2020-2024, justfont Co., LTD. (https://justfont.com/huninn/), with Reserved Font Names 'open huninn' and 'huninn'.
+Copyright (c) 2011-2016, The Varela Round Project Authors (https://github.com/alefalefalef/Varela-Round-Hebrew/), with Reserved Font Names 'Varela' and 'Varela Round'.
+Copyright (c) 2010, MOTOYA CO.,LTD. (Kosugi Maru, whose Han characters jf open huninn takes under the Apache License 2.0 in Kosugi-Maru-Apache-2.0.txt).
 Copyright (c) 2018-2022, Cyano Hao (https://github.com/CyanoHao/Resource-Han-Rounded).
-Portions Copyright (c) 2014-2021, Adobe (http://www.adobe.com/),
-with Reserved Font Name 'Source'.
-
-The Han characters of jf open huninn are derived from Kosugi Maru,
-Copyright (c) 2010 MOTOYA CO.,LTD., under the Apache License, Version 2.0,
-which LICENSE-Apache-2.0.txt holds.
+Copyright (c) 2014-2021, Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

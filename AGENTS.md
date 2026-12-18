@@ -19,7 +19,7 @@ Korean and English, and is released as a TrueType font on GitHub.
   licenses beside it. `tools/specimen.py`: draws `docs/specimen.png`, the
   sample the README shows, with the built font.
 - `OFL.txt`: the license, with every copyright holder of the source fonts.
-  `LICENSE-Apache-2.0.txt`: the license of the Kosugi Maru parts of 粉圓.
+  `Kosugi-Maru-Apache-2.0.txt`: the license of the Kosugi Maru parts of 粉圓.
 - `tests/`: the tests. `.github/workflows/`: the checks.
 - `pyproject.toml`: the dependencies, and the font's version.
 - Not committed: `.cache/`, where the downloads go, and `build/`.
@@ -29,9 +29,11 @@ Korean and English, and is released as a TrueType font on GitHub.
 - Do not edit vendored code, such as Git submodules and third-party
   directories. Change it upstream and update the pinned version instead.
 
-- Keep the license text of `OFL.txt` and `LICENSE-Apache-2.0.txt` word for
+- Keep the license text of `OFL.txt` and `Kosugi-Maru-Apache-2.0.txt` word for
   word. Only the copyright lines at the top of `OFL.txt` change, when the source
-  fonts change.
+  fonts change. Keep each on one line that starts with `Copyright (c)`, and
+  give no other file at the top a name with "license" or "copying" in it:
+  otherwise GitHub can't tell the repository's license.
 
 ## Design Rules
 

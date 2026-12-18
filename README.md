@@ -31,7 +31,7 @@ Han Rounded (the milk tea).
 ## 授權 License
 
 [SIL Open Font License 1.1](OFL.txt)，列有每位著作權人；粉圓的漢字改自小杉圓體，另附
-[Apache License 2.0](LICENSE-Apache-2.0.txt)。The font, and the scripts that build
+[Apache License 2.0](Kosugi-Maru-Apache-2.0.txt)。The font, and the scripts that build
 it, are under the SIL Open Font License 1.1.
 
 ## Documents

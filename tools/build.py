@@ -28,7 +28,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".cache"
 OUT = ROOT / "build"
 FILE_NAME = "BobaTea-Regular.ttf"
-LICENSES = ("OFL.txt", "LICENSE-Apache-2.0.txt")
+LICENSES = ("OFL.txt", "Kosugi-Maru-Apache-2.0.txt")
 
 
 @dataclass(frozen=True)

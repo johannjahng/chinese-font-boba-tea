@@ -140,7 +140,7 @@ Keep each log message short: a label, not a sentence.
 - The font's version is `version` in `pyproject.toml`, written the way fonts
   write theirs, such as `1.001`; `tools/build.py` reads it from there. Release
   it as the tag `v<version>`, such as `v1.001`, from `main`.
-- Attach `BobaTea-Regular.ttf`, `OFL.txt` and `LICENSE-Apache-2.0.txt` from
+- Attach `BobaTea-Regular.ttf`, `OFL.txt` and `Kosugi-Maru-Apache-2.0.txt` from
   `build/`. The font is for Windows, macOS and Linux.
 
 [Back to the README](../README.md)

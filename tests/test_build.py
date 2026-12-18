@@ -124,3 +124,15 @@ def test_unpack_takes_one_member(tmp_path: pathlib.Path):
 
     assert path.read_bytes() == b"tea"
     assert [p.name for p in path.parent.iterdir()] == ["Tea-Medium.ttf"]
+
+
+def test_github_can_tell_the_license():
+    # GitHub names the license only when the copyright lines are all it has to skip, and when no
+    # other file at the top looks like a license.
+    text = (build.ROOT / "OFL.txt").read_text(encoding="utf-8")
+    head, body = text.split("This Font Software is licensed", 1)
+    assert all(line.startswith("Copyright (c) ") for line in head.splitlines() if line)
+    official = "SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007"
+    assert official in body
+    others = [p.name for p in build.ROOT.iterdir() if re.search(r"licen[sc]e|copy(ing|right)", p.name, re.I)]
+    assert others == []
